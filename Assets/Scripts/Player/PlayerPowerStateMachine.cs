@@ -1,0 +1,56 @@
+using System;
+using UnityEngine;
+
+namespace Mario.Player {
+
+public enum PowerState
+{
+    Small,
+    Mushroom,
+    Fire,
+    Tanooki
+}
+
+public class PlayerPowerStateMachine : MonoBehaviour
+{
+    [SerializeField] private PowerState currentState = PowerState.Small;
+    public PowerState CurrentState { get; private set; } = PowerState.Small;
+
+    public event Action<PowerState> OnPowerStateChanged;
+
+    private void OnValidate() => SetState(currentState);
+
+        public void SetState(PowerState newState)
+    {
+        if (newState == CurrentState) return;
+
+        CurrentState = newState;
+        OnPowerStateChanged?.Invoke(CurrentState);
+    }
+
+    public void Downgrade()
+    {
+        switch (CurrentState)
+        {
+            case PowerState.Tanooki:
+            case PowerState.Fire:
+                SetState(PowerState.Mushroom);
+                break;
+
+            case PowerState.Mushroom:
+                SetState(PowerState.Small);
+                break;
+
+            case PowerState.Small:
+                Die();
+                break;
+        }
+    }
+
+    private void Die()
+    {
+        Debug.Log("Player died");
+        // Death logic
+    }
+}
+}

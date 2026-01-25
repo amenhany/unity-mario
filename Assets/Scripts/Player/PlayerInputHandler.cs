@@ -1,6 +1,8 @@
 using System;
 using UnityEngine;
 
+namespace Mario.Player {
+
 public class PlayerInputHandler : MonoBehaviour
 {
     public PlayerControls controls;
@@ -43,4 +45,5 @@ public class PlayerInputHandler : MonoBehaviour
     {
         controls.Gameplay.Disable();
     }
+}
 }

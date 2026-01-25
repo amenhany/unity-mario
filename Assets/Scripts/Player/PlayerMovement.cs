@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace PlayerController {
+namespace Mario.Player {
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class PlayerMovement : MonoBehaviour
@@ -15,7 +15,18 @@ public class PlayerMovement : MonoBehaviour
     private bool _isSprinting;
     private bool _isCrouching;
 
-    private void Awake() => _rb = GetComponent<Rigidbody2D>();
+    #region Animator Variables
+    private PlayerPowerStateMachine _state;
+
+    public bool IsWalking => Mathf.Abs(_moveInput) > 0.01f;
+    public bool IsCrouching => _isCrouching && _state.CurrentState != PowerState.Small;
+    #endregion
+
+    private void Awake()
+    {
+        _rb = GetComponent<Rigidbody2D>();
+        _state = GetComponent<PlayerPowerStateMachine>();
+    }
 
     private void OnEnable()
     {
@@ -31,7 +42,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (_isCrouching) return;
+        if (IsCrouching) return;
 
         float maxSpeed = _isSprinting ? sprintSpeed : walkSpeed;
         float targetSpeed = _moveInput * maxSpeed;

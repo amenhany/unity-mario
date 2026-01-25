@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace PlayerController {
+namespace Mario.Player {
 
     public class PlayerJump : MonoBehaviour
     {
@@ -9,16 +9,26 @@ namespace PlayerController {
         public float coyoteTime = 0.15f;
         public float jumpBuffer = 0.1f;
 
-        public Transform groundCheck;
         public float groundCheckRadius = 0.1f;
         public LayerMask groundLayer;
 
         private Rigidbody2D _rb;
+        private Collider2D _collider;
+
         private float _coyoteCounter;
         private float _jumpBufferCounter;
         private bool _isJumping;
 
-        private void Awake() => _rb = GetComponent<Rigidbody2D>();
+        #region Animator Variables
+        public bool IsJumping => _isJumping;
+        public bool IsGrounded { get; private set; }
+        #endregion
+
+        private void Awake()
+        {
+            _rb = GetComponent<Rigidbody2D>();
+            _collider = GetComponent<Collider2D>();
+        }
 
         private void OnEnable()
         {
@@ -29,9 +39,10 @@ namespace PlayerController {
 
         private void FixedUpdate()
         {
-            bool grounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
+            var bottom = _collider.bounds.center - new Vector3(0, _collider.bounds.extents.y, 0);
+            IsGrounded = Physics2D.OverlapCircle(bottom, groundCheckRadius, groundLayer);
 
-            if (grounded) _coyoteCounter = coyoteTime;
+            if (IsGrounded) _coyoteCounter = coyoteTime;
             else _coyoteCounter -= Time.fixedDeltaTime;
 
             _jumpBufferCounter -= Time.fixedDeltaTime;

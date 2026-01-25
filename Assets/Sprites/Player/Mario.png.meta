@@ -10890,29 +10890,6 @@ TextureImporter:
       weights: []
     - serializedVersion: 2
       name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_177
-      rect:
-        serializedVersion: 2
-        x: 102
-        y: 607
-        width: 42
-        height: 274
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fb1574ebec4cca090800000000000000
-      internalID: -8021820444019043905
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
         - Mario-2_178
       rect:
         serializedVersion: 2
@@ -12543,14 +12520,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_249
+      name: mario_small_jump
       rect:
         serializedVersion: 2
-        x: 119
-        y: 847
-        width: 18
-        height: 18
+        x: 120
+        y: 848
+        width: 16
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -12612,14 +12588,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_252
+      name: mario_small_sprint1
       rect:
         serializedVersion: 2
-        x: 319
-        y: 847
-        width: 18
-        height: 18
+        x: 320
+        y: 848
+        width: 16
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -12635,14 +12610,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_253
+      name: mario_small_sprint2
       rect:
         serializedVersion: 2
-        x: 340
-        y: 847
-        width: 18
-        height: 18
+        x: 341
+        y: 848
+        width: 16
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -12658,14 +12632,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_254
+      name: mario_small_sprint_jump
       rect:
         serializedVersion: 2
-        x: 431
-        y: 847
-        width: 18
-        height: 18
+        x: 432
+        y: 848
+        width: 16
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -13000,17 +12973,16 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_269
+      name: mario_big_jump
       rect:
         serializedVersion: 2
-        x: 119
-        y: 807
-        width: 18
-        height: 28
+        x: 120
+        y: 808
+        width: 16
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 0, y: 0, z: 0, w: 6}
       customData: 
       outline: []
       physicsShape: []
@@ -13023,17 +12995,16 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_270
+      name: mario_big_fall
       rect:
         serializedVersion: 2
-        x: 144
-        y: 807
-        width: 18
-        height: 28
+        x: 145
+        y: 808
+        width: 16
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 0, y: 0, z: 0, w: 6}
       customData: 
       outline: []
       physicsShape: []
@@ -13115,17 +13086,16 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_274
+      name: mario_big_sprint1
       rect:
         serializedVersion: 2
-        x: 319
-        y: 807
-        width: 21
-        height: 29
+        x: 314
+        y: 808
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 5, y: 0, z: 8, w: 5}
       customData: 
       outline: []
       physicsShape: []
@@ -13138,17 +13108,16 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_275
+      name: mario_big_sprint2
       rect:
         serializedVersion: 2
-        x: 344
-        y: 807
-        width: 21
-        height: 29
+        x: 339
+        y: 808
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 6, y: 0, z: 7, w: 5}
       customData: 
       outline: []
       physicsShape: []
@@ -13161,17 +13130,16 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_276
+      name: mario_big_sprint3
       rect:
         serializedVersion: 2
-        x: 369
+        x: 364
         y: 807
-        width: 21
-        height: 28
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 6, y: 1, z: 7, w: 5}
       customData: 
       outline: []
       physicsShape: []
@@ -13184,17 +13152,16 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_277
+      name: mario_big_sprint_jump
       rect:
         serializedVersion: 2
-        x: 431
-        y: 807
-        width: 21
-        height: 28
+        x: 426
+        y: 808
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 6, y: 0, z: 7, w: 6}
       customData: 
       outline: []
       physicsShape: []
@@ -32504,17 +32471,16 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_1117
+      name: mario_big_crouch
       rect:
         serializedVersion: 2
         x: 953
         y: 270
         width: 16
-        height: 20
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 0, y: 0, z: 0, w: 13}
       customData: 
       outline: []
       physicsShape: []
@@ -45530,7 +45496,6 @@ TextureImporter:
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1114: 7451551391783272426
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1115: -4349296038469219714
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1116: 994688494616245483
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1117: 5126501525323173905
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1118: -2696207291260106526
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1119: -8242852449826701412
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_112: -2791460758574393611
@@ -46239,13 +46204,9 @@ TextureImporter:
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_244: 4166880807856153652
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_245: -6376078334653425890
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_246: 9057895400335931958
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_249: -7946172726866105369
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_25: -3067089247747514573
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_250: -1426941495950768566
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_251: -7806401505870442353
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_252: -4239240339534142513
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_253: 2075353656627156252
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_254: -7175628834762514016
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_255: -188845148771665821
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_256: 6653361909622524847
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_257: -1200626520939828011
@@ -46258,16 +46219,10 @@ TextureImporter:
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_263: -5936371447383236650
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_264: 7561636714279111815
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_265: -4802694457481255167
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_269: 6375191150227173168
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_27: -8885445369249195401
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_270: 5169645550803664300
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_271: 2097098987451557858
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_272: 5292201313374400055
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_273: -1265486007234233450
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_274: -6569621803613465161
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_275: 3736305344229345091
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_276: -6287892738021498954
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_277: 6055777845562401639
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_278: -1780927135333330385
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_279: 9026296304498188523
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_28: 9030901074652948612
@@ -47070,9 +47025,20 @@ TextureImporter:
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_998: 1263722474597109490
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_999: 7398500641867981873
       mario_big: -3691868548748367864
+      mario_big_crouch: 5126501525323173905
+      mario_big_fall: 5169645550803664300
+      mario_big_jump: 6375191150227173168
+      mario_big_sprint1: -6569621803613465161
+      mario_big_sprint2: 3736305344229345091
+      mario_big_sprint3: -6287892738021498954
+      mario_big_sprint_jump: 6055777845562401639
       mario_big_walk1: -5589898215937054347
       mario_big_walk2: 8583240836534467943
       mario_small: -1379950377108592375
+      mario_small_jump: -7946172726866105369
+      mario_small_sprint1: -4239240339534142513
+      mario_small_sprint2: 2075353656627156252
+      mario_small_sprint_jump: -7175628834762514016
       mario_small_walk: 4255378318807864490
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
