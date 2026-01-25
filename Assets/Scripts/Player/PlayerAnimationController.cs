@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.U2D.Animation;
 
 namespace Mario.Player {
@@ -45,6 +46,7 @@ public class PlayerAnimationController : MonoBehaviour
     private void OnEnable()
     {
         _state.OnPowerStateChanged += ApplyAnimationController;
+        _state.OnPlayerDeath += ApplyDeathAnimation;
     }
 
     private void Update()
@@ -92,6 +94,13 @@ public class PlayerAnimationController : MonoBehaviour
     {
         TimeController.Unfreeze();
         _animator.updateMode = AnimatorUpdateMode.Normal;
+    }
+
+    public void ApplyDeathAnimation()
+    {
+        _animator.updateMode = AnimatorUpdateMode.UnscaledTime;
+        _animator.ResetTrigger("Death");
+        _animator.SetTrigger("Death");
     }
 }
 }

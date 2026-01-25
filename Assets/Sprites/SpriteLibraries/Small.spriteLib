@@ -131,6 +131,17 @@ MonoBehaviour:
       m_SpriteOverride: {fileID: -1379950377108592375, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
     m_FromMain: 0
     m_EntryOverrideCount: 3
+  - m_Name: Death
+    m_Hash: 646380074
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: mario_death
+      m_Hash: 1045492035
+      m_Sprite: {fileID: 2662359670624845436, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 2662359670624845436, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
   m_PrimaryLibraryGUID: 
-  m_ModificationHash: 639049705970153770
+  m_ModificationHash: 639049796454690350
   m_Version: 1

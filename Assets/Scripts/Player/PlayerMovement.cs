@@ -1,4 +1,6 @@
+using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace Mario.Player {
 
@@ -15,6 +17,8 @@ public class PlayerMovement : MonoBehaviour
     private bool _isSprinting;
     private bool _isCrouching;
 
+    private CapsuleCollider2D _collider;
+
     #region Animator Variables
     private PlayerPowerStateMachine _state;
 
@@ -26,6 +30,7 @@ public class PlayerMovement : MonoBehaviour
     {
         _rb = GetComponent<Rigidbody2D>();
         _state = GetComponent<PlayerPowerStateMachine>();
+        _collider = GetComponent<CapsuleCollider2D>();
     }
 
     private void OnEnable()
@@ -38,6 +43,8 @@ public class PlayerMovement : MonoBehaviour
 
         input.OnCrouchPressed += () => _isCrouching = true;
         input.OnCrouchReleased += () => _isCrouching = false;
+
+        _state.OnPlayerDeath += OnDeath;
     }
 
     private void FixedUpdate()
@@ -60,6 +67,21 @@ public class PlayerMovement : MonoBehaviour
         //     rb.gravityScale = fallGravityMultiplier;
         // else
         //     rb.gravityScale = 1f;
+    }
+
+    private void OnDeath() => StartCoroutine(PlayDeathPhysics());
+
+    private IEnumerator PlayDeathPhysics()
+    {
+        _collider.enabled = false;
+        _rb.bodyType = RigidbodyType2D.Static;
+
+        yield return new WaitForSeconds(0.8f);
+        _rb.bodyType = RigidbodyType2D.Dynamic;
+        _rb.linearVelocity = new Vector2(0f, 12f);
+
+        yield return new WaitForSeconds(3);
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 }
 

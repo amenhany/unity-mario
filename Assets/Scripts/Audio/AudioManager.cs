@@ -47,11 +47,14 @@ public class AudioManager : MonoBehaviour
         }
     }
 
-    public void PlayMusic(AudioClip clip, bool loop = true)
+    public void PlayMusic(AudioKey key, bool loop = true)
     {
-        musicSource.clip = clip;
-        musicSource.loop = loop;
-        musicSource.Play();
+        if (clipDict.TryGetValue(key, out var clip) && clip != null)
+        {
+            musicSource.clip = clip;
+            musicSource.loop = loop;
+            musicSource.Play();
+        }
     }
 
     public void StopMusic() => musicSource.Stop();

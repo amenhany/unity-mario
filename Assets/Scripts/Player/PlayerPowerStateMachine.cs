@@ -18,6 +18,7 @@ public class PlayerPowerStateMachine : MonoBehaviour
     public PowerState CurrentState { get; private set; } = PowerState.Small;
 
     public event Action<PowerState, PowerState> OnPowerStateChanged;
+    public event Action OnPlayerDeath;
 
     private void OnValidate() => SetState(currentState);
 
@@ -53,8 +54,9 @@ public class PlayerPowerStateMachine : MonoBehaviour
 
     private void Die()
     {
-        Debug.Log("Player died");
-        // Death logic
+        AudioManager.Instance.StopMusic();
+        AudioManager.Instance.PlaySFX(AudioKey.Death);
+        OnPlayerDeath?.Invoke();
     }
 }
 }

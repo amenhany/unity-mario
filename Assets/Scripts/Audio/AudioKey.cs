@@ -8,6 +8,7 @@ public enum AudioKey
     Jump,
     PowerUp,
     PowerDown,
+    Death,
     #endregion
 
     #region Music
