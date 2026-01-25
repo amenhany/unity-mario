@@ -1,3 +1,4 @@
+using Mario.Audio;
 using UnityEngine;
 
 namespace Mario.Player {
@@ -53,6 +54,8 @@ namespace Mario.Player {
                 _rb.linearVelocity = new Vector2(_rb.linearVelocityX, jumpPower);
                 _isJumping = true;
                 _jumpBufferCounter = 0;
+
+                AudioManager.Instance.PlaySFX(AudioKey.Jump);
             }
         }
 

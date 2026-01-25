@@ -1,4 +1,5 @@
 using System;
+using Mario.Audio;
 using UnityEngine;
 
 namespace Mario.Player {
@@ -23,6 +24,9 @@ public class PlayerPowerStateMachine : MonoBehaviour
     public void SetState(PowerState newState)
     {
         if (newState == CurrentState) return;
+
+        if (newState > CurrentState) AudioManager.Instance.PlaySFX(AudioKey.PowerUp);
+        else AudioManager.Instance.PlaySFX(AudioKey.PowerDown);
 
         OnPowerStateChanged?.Invoke(newState, CurrentState);
         CurrentState = newState;
