@@ -12483,8 +12483,8 @@ TextureImporter:
         y: 848
         width: 16
         height: 16
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -12505,8 +12505,8 @@ TextureImporter:
         y: 848
         width: 16
         height: 16
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -12527,8 +12527,8 @@ TextureImporter:
         y: 848
         width: 16
         height: 16
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -12595,8 +12595,8 @@ TextureImporter:
         y: 848
         width: 16
         height: 16
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -12617,8 +12617,8 @@ TextureImporter:
         y: 848
         width: 16
         height: 16
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -12639,8 +12639,8 @@ TextureImporter:
         y: 848
         width: 16
         height: 16
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -12914,9 +12914,9 @@ TextureImporter:
         y: 808
         width: 16
         height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 4}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 5}
       customData: 
       outline: []
       physicsShape: []
@@ -12936,8 +12936,8 @@ TextureImporter:
         y: 808
         width: 16
         height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 5}
       customData: 
       outline: []
@@ -12958,8 +12958,8 @@ TextureImporter:
         y: 807
         width: 16
         height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 1, z: 0, w: 5}
       customData: 
       outline: []
@@ -12980,8 +12980,8 @@ TextureImporter:
         y: 808
         width: 16
         height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 6}
       customData: 
       outline: []
@@ -13002,8 +13002,8 @@ TextureImporter:
         y: 808
         width: 16
         height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 6}
       customData: 
       outline: []
@@ -13093,8 +13093,8 @@ TextureImporter:
         y: 808
         width: 32
         height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 5, y: 0, z: 8, w: 5}
       customData: 
       outline: []
@@ -13115,8 +13115,8 @@ TextureImporter:
         y: 808
         width: 32
         height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 6, y: 0, z: 7, w: 5}
       customData: 
       outline: []
@@ -13137,8 +13137,8 @@ TextureImporter:
         y: 807
         width: 32
         height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 6, y: 1, z: 7, w: 5}
       customData: 
       outline: []
@@ -13159,8 +13159,8 @@ TextureImporter:
         y: 808
         width: 32
         height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 6, y: 0, z: 7, w: 6}
       customData: 
       outline: []
@@ -24651,14 +24651,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_777
+      name: mario_death
       rect:
         serializedVersion: 2
-        x: 839
-        y: 440
-        width: 18
-        height: 18
+        x: 840
+        y: 441
+        width: 16
+        height: 16
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -24674,17 +24673,16 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_778
+      name: mario_big_turn
       rect:
         serializedVersion: 2
-        x: 973
-        y: 429
-        width: 18
-        height: 30
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+        x: 974
+        y: 430
+        width: 16
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 4}
       customData: 
       outline: []
       physicsShape: []
@@ -25640,16 +25638,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_820
+      name: mario_small_turn
       rect:
         serializedVersion: 2
         x: 953
-        y: 429
+        y: 430
         width: 16
-        height: 18
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -29412,17 +29409,16 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_984
+      name: mario_big_pipe
       rect:
         serializedVersion: 2
-        x: 974
-        y: 313
-        width: 18
-        height: 29
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+        x: 975
+        y: 314
+        width: 16
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 5}
       customData: 
       outline: []
       physicsShape: []
@@ -30263,16 +30259,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_1021
+      name: mario_small_pipe
       rect:
         serializedVersion: 2
-        x: 952
-        y: 313
-        width: 18
-        height: 18
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 953
+        y: 314
+        width: 16
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -30792,17 +30787,16 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters
-        - Mario-2_1044
+      name: mario_transition
       rect:
         serializedVersion: 2
         x: 717
-        y: 294
+        y: 295
         width: 16
-        height: 24
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 10}
       customData: 
       outline: []
       physicsShape: []
@@ -32478,8 +32472,8 @@ TextureImporter:
         y: 270
         width: 16
         height: 32
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 13}
       customData: 
       outline: []
@@ -45390,7 +45384,6 @@ TextureImporter:
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1019: 5271268113496055272
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_102: 8674804957174059077
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1020: -7421591578938782540
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1021: 8655045456117265225
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1022: 2689129952494637956
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1023: -5840620554375877212
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1024: -7963317966955315086
@@ -45415,7 +45408,6 @@ TextureImporter:
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1041: -4201170070760034124
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1042: 2870166896949869616
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1043: -5135947667397017739
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1044: 5620535611798437051
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1045: -2423155880352777458
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1046: 2734635657727859080
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_1047: -713476676534843335
@@ -46777,8 +46769,6 @@ TextureImporter:
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_774: 4969281175316755093
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_775: 9030176861440150269
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_776: 2518153982740018858
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_777: 2662359670624845436
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_778: 6313488745333739488
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_779: -4169651236531522660
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_78: 79958605591199231
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_780: -6502058612056180759
@@ -46826,7 +46816,6 @@ TextureImporter:
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_818: 3916981037340698683
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_819: 3235639272713815371
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_82: -2223106324870288350
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_820: 8540817554140528448
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_821: -152992356779221008
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_822: 7708647101983675205
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_823: -1814261871572195887
@@ -47007,7 +46996,6 @@ TextureImporter:
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_981: -8623532872284592242
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_982: 1516165859880695711
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_983: 6044890063377274423
-      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_984: 3444243085623365057
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_985: -350535194562803846
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_986: 5657756308083760655
       SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Playable Characters - Mario-2_987: -4452077365442316020
@@ -47028,18 +47016,24 @@ TextureImporter:
       mario_big_crouch: 5126501525323173905
       mario_big_fall: 5169645550803664300
       mario_big_jump: 6375191150227173168
+      mario_big_pipe: 3444243085623365057
       mario_big_sprint1: -6569621803613465161
       mario_big_sprint2: 3736305344229345091
       mario_big_sprint3: -6287892738021498954
       mario_big_sprint_jump: 6055777845562401639
+      mario_big_turn: 6313488745333739488
       mario_big_walk1: -5589898215937054347
       mario_big_walk2: 8583240836534467943
+      mario_death: 2662359670624845436
       mario_small: -1379950377108592375
       mario_small_jump: -7946172726866105369
+      mario_small_pipe: 8655045456117265225
       mario_small_sprint1: -4239240339534142513
       mario_small_sprint2: 2075353656627156252
       mario_small_sprint_jump: -7175628834762514016
+      mario_small_turn: 8540817554140528448
       mario_small_walk: 4255378318807864490
+      mario_transition: 5620535611798437051
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

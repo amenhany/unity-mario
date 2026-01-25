@@ -31,13 +31,13 @@ public class PlayerColliderController : MonoBehaviour
         _state.OnPowerStateChanged += ApplyCollider;
     }
 
-    public void ApplyCollider(PowerState state)
+    public void ApplyCollider(PowerState newState, PowerState _)
     {
         foreach (var c in sizes)
         {
             if (_isCrouching && c.state != PowerState.Small) continue;
 
-            if (_isCrouching || c.state == state)
+            if (_isCrouching || c.state == newState)
             {
                 capsuleCollider.size = c.size;
                 capsuleCollider.offset = c.offset;

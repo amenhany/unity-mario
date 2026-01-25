@@ -5,6 +5,7 @@ namespace Mario.Player {
     public class PlayerJump : MonoBehaviour
     {
         public float jumpPower = 15f;
+        [Range(0f, 1f)]
         public float jumpCutMultiplier = 0.5f;
         public float coyoteTime = 0.15f;
         public float jumpBuffer = 0.1f;

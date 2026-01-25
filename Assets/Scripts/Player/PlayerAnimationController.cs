@@ -49,6 +49,8 @@ public class PlayerAnimationController : MonoBehaviour
 
     private void Update()
     {
+        if (TimeController.IsFrozen) return;
+
         _animator.SetBool("isWalking", _movement.IsWalking);
         _animator.SetBool("isSprinting", (_movement.sprintSpeed/2 - Mathf.Abs(_rb.linearVelocityX)) < 3f);
         _animator.SetBool("isJumping", _jump.IsJumping);
@@ -64,16 +66,32 @@ public class PlayerAnimationController : MonoBehaviour
         else if (_rb.linearVelocityX < -0.01f && !_sr.flipX) _sr.flipX = true;
     }
 
-    public void ApplyAnimationController(PowerState state)
+    public void ApplyAnimationController(PowerState newState, PowerState oldState)
     {
+        string power = newState > oldState ? "PowerUp" : "PowerDown";
+        _animator.updateMode = AnimatorUpdateMode.UnscaledTime;
+        TimeController.Freeze();
+
+        Debug.Log($"New State: {newState}, Old State: {oldState}, Power: {power}");
+
         foreach (var c in powerStateSprites)
         {
-            if (c.state == state)
+            if (c.state == newState)
             {
                 _spriteLibrary.spriteLibraryAsset = c.asset;
-                return;
+                break;
             }
         }
+
+        _animator.ResetTrigger("PowerUp");
+        _animator.ResetTrigger("PowerDown");
+        _animator.SetTrigger(power);
+    }
+
+    public void OnPowerAnimationEnd()
+    {
+        TimeController.Unfreeze();
+        _animator.updateMode = AnimatorUpdateMode.Normal;
     }
 }
 }

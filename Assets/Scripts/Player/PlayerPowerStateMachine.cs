@@ -16,16 +16,16 @@ public class PlayerPowerStateMachine : MonoBehaviour
     [SerializeField] private PowerState currentState = PowerState.Small;
     public PowerState CurrentState { get; private set; } = PowerState.Small;
 
-    public event Action<PowerState> OnPowerStateChanged;
+    public event Action<PowerState, PowerState> OnPowerStateChanged;
 
     private void OnValidate() => SetState(currentState);
 
-        public void SetState(PowerState newState)
+    public void SetState(PowerState newState)
     {
         if (newState == CurrentState) return;
 
+        OnPowerStateChanged?.Invoke(newState, CurrentState);
         CurrentState = newState;
-        OnPowerStateChanged?.Invoke(CurrentState);
     }
 
     public void Downgrade()
