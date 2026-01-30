@@ -53,16 +53,17 @@ public class PlayerAnimationController : MonoBehaviour
     {
         if (TimeController.IsFrozen) return;
 
-        _animator.SetBool("isWalking", _movement.IsWalking);
+        _animator.SetBool("isWalking", Mathf.Abs(_movement.Input) > 0.01f);
         _animator.SetBool("isSprinting", (_movement.sprintSpeed/2 - Mathf.Abs(_rb.linearVelocityX)) < 3f);
         _animator.SetBool("isJumping", _jump.IsJumping);
         _animator.SetBool("isGrounded", _jump.IsGrounded);
         _animator.SetBool("isCrouching", _movement.IsCrouching);
+        _animator.SetBool("isTurning", Mathf.Sign(_movement.Input) != Mathf.Sign(_rb.linearVelocityX));
 
-        _animator.SetFloat("velocityX", _rb.linearVelocityX);
+        _animator.SetFloat("velocityX", Mathf.Abs(_rb.linearVelocityX));
         _animator.SetFloat("velocityY", _rb.linearVelocityY);
 
-        _animator.SetFloat("sprintMultiplier", Mathf.Clamp(_rb.linearVelocityX, 1, 2));
+        _animator.SetFloat("sprintMultiplier", Mathf.Clamp(Mathf.Abs(_rb.linearVelocityX)/4, 1, 2));
 
         if (_rb.linearVelocityX > 0.01f && _sr.flipX) _sr.flipX = false;
         else if (_rb.linearVelocityX < -0.01f && !_sr.flipX) _sr.flipX = true;

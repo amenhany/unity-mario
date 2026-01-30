@@ -11,9 +11,9 @@ TagManager:
   - Ground
   - Water
   - UI
-  - ItemBody
-  - ItemTrigger
+  - Item
   - Player
+  - 
   - 
   - 
   - 
@@ -40,6 +40,9 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Player
+    uniqueID: 1465042073
     locked: 0
   m_RenderingLayers:
   - Default

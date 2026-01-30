@@ -1,0 +1,2393 @@
+fileFormatVersion: 2
+guid: 69aaa9cd0ede248a58d318700d60db0f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 87233344985705591
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_0
+  - first:
+      213: 3283488253621486918
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_1
+  - first:
+      213: -1201374941033133958
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_2
+  - first:
+      213: 6327652263847155654
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_3
+  - first:
+      213: 3399300355231682221
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_4
+  - first:
+      213: 6940830737238666386
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_5
+  - first:
+      213: -2229561528240985056
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_6
+  - first:
+      213: 9113508471850086449
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_7
+  - first:
+      213: 3531217924069224204
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_8
+  - first:
+      213: 3146539058781075124
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_9
+  - first:
+      213: 6757084060425703936
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_10
+  - first:
+      213: 7616856899843603816
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_11
+  - first:
+      213: -6422772192545505863
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_12
+  - first:
+      213: 6286572123169933950
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_13
+  - first:
+      213: 6725131403444678705
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_14
+  - first:
+      213: -6382436809160665510
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_15
+  - first:
+      213: -860381548072328221
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_16
+  - first:
+      213: 7638362091681446813
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_17
+  - first:
+      213: -8540077032696593585
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_18
+  - first:
+      213: 6895115253444407515
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_19
+  - first:
+      213: -6221099612851917054
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_20
+  - first:
+      213: -3751149322197323607
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_21
+  - first:
+      213: 560240274785523703
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_22
+  - first:
+      213: -7656818178689033464
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_23
+  - first:
+      213: -3910755388849012642
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_24
+  - first:
+      213: 4169534735441666636
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_25
+  - first:
+      213: 5929697380597370944
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_26
+  - first:
+      213: 5273828789261233844
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_27
+  - first:
+      213: 4397147809784365088
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_28
+  - first:
+      213: -5542016416907127291
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_29
+  - first:
+      213: 2689393404804587730
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_30
+  - first:
+      213: 5452483024185053690
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_31
+  - first:
+      213: 9165910176554141467
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_32
+  - first:
+      213: 807493651121621491
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_33
+  - first:
+      213: 1468110871614299987
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_34
+  - first:
+      213: 1482312848683526842
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_35
+  - first:
+      213: 2646264290186445270
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_36
+  - first:
+      213: 6914713265600681762
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_37
+  - first:
+      213: -636072788411633086
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_38
+  - first:
+      213: 6274817317479364016
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_39
+  - first:
+      213: 5705726120230069382
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_40
+  - first:
+      213: -2388123278913803093
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_41
+  - first:
+      213: -1702941228051630677
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_42
+  - first:
+      213: -142941604282076821
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_43
+  - first:
+      213: 7425195908502897745
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_44
+  - first:
+      213: -3143527450475701132
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_45
+  - first:
+      213: -8748578193193120181
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_46
+  - first:
+      213: -3811121569926396347
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_47
+  - first:
+      213: 3739940047899443950
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_48
+  - first:
+      213: 6921314675635021091
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_49
+  - first:
+      213: 1329675832999971051
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_50
+  - first:
+      213: 3941453421566099288
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_51
+  - first:
+      213: -5447655067798569435
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_52
+  - first:
+      213: 5612440838696085989
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_53
+  - first:
+      213: -2766461689212327280
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_54
+  - first:
+      213: 6733904093870563768
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_55
+  - first:
+      213: 9031037448933007628
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_56
+  - first:
+      213: -3956957423101459422
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_57
+  - first:
+      213: -1071068567951002431
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_58
+  - first:
+      213: 1316898456119134027
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_59
+  - first:
+      213: 6125828679320685058
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_60
+  - first:
+      213: -9218498003612388396
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_61
+  - first:
+      213: -9083516974974939602
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_62
+  - first:
+      213: 885127063038176387
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_63
+  - first:
+      213: -1426349855964371555
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_64
+  - first:
+      213: -1336989844373311583
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_65
+  - first:
+      213: 5316165419694018574
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_66
+  - first:
+      213: -2575915816232699511
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_67
+  - first:
+      213: 8168497275435099345
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_68
+  - first:
+      213: -5660773819323927479
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_69
+  - first:
+      213: -2036100476495571130
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_70
+  - first:
+      213: 3995509318491970084
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_71
+  - first:
+      213: 2402234794481294480
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_72
+  - first:
+      213: 3618224485967582810
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_73
+  - first:
+      213: 914298674114135547
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_74
+  - first:
+      213: -8867924410881678101
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_75
+  - first:
+      213: -1822585056165102740
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_76
+  - first:
+      213: 5471245550041475892
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_77
+  - first:
+      213: -1438697883866845990
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_78
+  - first:
+      213: -8327659249651003878
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_79
+  - first:
+      213: 1246019048621446742
+    second: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+      Ups-2_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 167
+        width: 42
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c217cd34ae53100800000000000000
+      internalID: 87233344985705591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mushroom
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 150
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645c6458b2b419d20800000000000000
+      internalID: 3283488253621486918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireflower
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 150
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a780aa53bdbd35fe0800000000000000
+      internalID: -1201374941033133958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tanooki_leaf
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 150
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c75ec8653650d750800000000000000
+      internalID: 6327652263847155654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_4
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 149
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae817ea9adbc2f20800000000000000
+      internalID: 3399300355231682221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_5
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 149
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c293b08c8c25060800000000000000
+      internalID: 6940830737238666386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_6
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 149
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ca1505a910f01e0800000000000000
+      internalID: -2229561528240985056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 150
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13033227bafa97e70800000000000000
+      internalID: 9113508471850086449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_8
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 149
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f63a42ef7610130800000000000000
+      internalID: 3531217924069224204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_9
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 149
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6b9865a90caab20800000000000000
+      internalID: 3146539058781075124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: one_up
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 150
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002d023072cf5cd50800000000000000
+      internalID: 6757084060425703936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_11
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 121
+        width: 34
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d392c9ef284b960800000000000000
+      internalID: 7616856899843603816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_12
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 121
+        width: 42
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd711e58babdd6a0800000000000000
+      internalID: -6422772192545505863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_13
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 131
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7aca60d9046e3750800000000000000
+      internalID: 6286572123169933950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_14
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 131
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130f4225167745d50800000000000000
+      internalID: 6725131403444678705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_15
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 131
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a56d994a9870d67a0800000000000000
+      internalID: -6382436809160665510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_16
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 103
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e329df5a8f4f04f0800000000000000
+      internalID: -860381548072328221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_17
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 93
+        width: 26
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b7b744ad9e00a60800000000000000
+      internalID: 7638362091681446813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_18
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 103
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43c5af9f2d8b7980800000000000000
+      internalID: -8540077032696593585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_19
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 93
+        width: 50
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd07ee68ace50bf50800000000000000
+      internalID: 6895115253444407515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_20
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 103
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f24a7ecd63aa9a0800000000000000
+      internalID: -6221099612851917054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_21
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 103
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a03bfed09d31fbc0800000000000000
+      internalID: -3751149322197323607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_22
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 103
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f75577cf8f56c700800000000000000
+      internalID: 560240274785523703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_23
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 103
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b9c7d1f648db590800000000000000
+      internalID: -7656818178689033464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_24
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 103
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50c534a1b43ab9c0800000000000000
+      internalID: -3910755388849012642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_25
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 103
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4227a030c92dd930800000000000000
+      internalID: 4169534735441666636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_26
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 103
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040121cc9548a4250800000000000000
+      internalID: 5929697380597370944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_27
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 103
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bee4268757603940800000000000000
+      internalID: 5273828789261233844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_28
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 103
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020851bc2aec50d30800000000000000
+      internalID: 4397147809784365088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_29
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 103
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5061ed28e6dc613b0800000000000000
+      internalID: -5542016416907127291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_30
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 103
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0e7aa7d05a25520800000000000000
+      internalID: 2689393404804587730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_31
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 103
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1d5680c6c1bab40800000000000000
+      internalID: 5452483024185053690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_32
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 103
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17c5a41ebad33f70800000000000000
+      internalID: 9165910176554141467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_33
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 103
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9cc79823bc43b00800000000000000
+      internalID: 807493651121621491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_34
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 75
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f95713f07cf5410800000000000000
+      internalID: 1468110871614299987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_35
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 57
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba67c7aeab329410800000000000000
+      internalID: 1482312848683526842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_36
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 75
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d14d56f95b69b420800000000000000
+      internalID: 2646264290186445270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_37
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 57
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2275fcf441ff5ff50800000000000000
+      internalID: 6914713265600681762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_38
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 75
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242be634b273c27f0800000000000000
+      internalID: -636072788411633086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_39
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 57
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5b3d6da11a41750800000000000000
+      internalID: 6274817317479364016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_40
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 75
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6842bf51dafce2f40800000000000000
+      internalID: 5705726120230069382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_41
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 57
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac6088d78eabded0800000000000000
+      internalID: -2388123278913803093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_42
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 75
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba57d94c9ffed58e0800000000000000
+      internalID: -1702941228051630677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_43
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 57
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6174254e5b240ef0800000000000000
+      internalID: -142941604282076821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_44
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 57
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154cff1a6589b0760800000000000000
+      internalID: 7425195908502897745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_45
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 75
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47cd4bc5072ff54d0800000000000000
+      internalID: -3143527450475701132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_46
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 75
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ecef83c7ec69680800000000000000
+      internalID: -8748578193193120181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_47
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 57
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54645b4df1d2c1bc0800000000000000
+      internalID: -3811121569926396347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_48
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 57
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2cd4498afe6e330800000000000000
+      internalID: 3739940047899443950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_49
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 75
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3256cebd6037d0060800000000000000
+      internalID: 6921314675635021091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_50
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 75
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8826c0025f37210800000000000000
+      internalID: 1329675832999971051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_51
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 57
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ff133110bd2b630800000000000000
+      internalID: 3941453421566099288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_52
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 75
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e7209249a0664b0800000000000000
+      internalID: -5447655067798569435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_53
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 57
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e92061f43563ed40800000000000000
+      internalID: 5612440838696085989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_54
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 75
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09aa5c140cd8b99d0800000000000000
+      internalID: -2766461689212327280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_55
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 57
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b124ba7812a37d50800000000000000
+      internalID: 6733904093870563768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_56
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 57
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01e6e816b0b45d70800000000000000
+      internalID: 9031037448933007628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_57
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 75
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22441b440301619c0800000000000000
+      internalID: -3956957423101459422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_58
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 75
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4b13defccc221f0800000000000000
+      internalID: -1071068567951002431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_59
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 57
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47cd3a2b20964210800000000000000
+      internalID: 1316898456119134027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_60
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 75
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a4fc15ab0530550800000000000000
+      internalID: 6125828679320685058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_61
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 47
+        width: 42
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3390c48e0511080800000000000000
+      internalID: -9218498003612388396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_62
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 29
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e4363107dd0f180800000000000000
+      internalID: -9083516974974939602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_63
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 29
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ca97dcf5a984c00800000000000000
+      internalID: 885127063038176387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_64
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 29
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9560d5fc56943ce0800000000000000
+      internalID: -1426349855964371555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_65
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 47
+        width: 50
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afe2d9f1de027de0800000000000000
+      internalID: -1336989844373311583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_66
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 29
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00d3107840d6c940800000000000000
+      internalID: 5316165419694018574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_67
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 29
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989b3228632804cd0800000000000000
+      internalID: -2575915816232699511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_68
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 29
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d42e035ef45c5170800000000000000
+      internalID: 8168497275435099345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_69
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 29
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944bd511434e071b0800000000000000
+      internalID: -5660773819323927479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_70
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 29
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6475a7387615eb3e0800000000000000
+      internalID: -2036100476495571130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_71
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 29
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a1a795e86e27730800000000000000
+      internalID: 3995509318491970084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_72
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 29
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c142861d3765120800000000000000
+      internalID: 2402234794481294480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_73
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 29
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a56d7b3fff3863230800000000000000
+      internalID: 3618224485967582810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_74
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 29
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf50f29cccd30bc00800000000000000
+      internalID: 914298674114135547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_75
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 29
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4e16a8bbdcee480800000000000000
+      internalID: -8867924410881678101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_76
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 29
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bf7524c80e4b6e0800000000000000
+      internalID: -1822585056165102740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_77
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 19
+        width: 50
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ba82107d4cdeb40800000000000000
+      internalID: 5471245550041475892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_78
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adca20da5e7b80ce0800000000000000
+      internalID: -1438697883866845990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_79
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e4e06c8063e6c80800000000000000
+      internalID: -8327659249651003878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power
+        Ups-2_80
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 19
+        width: 34
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656937819bfba4110800000000000000
+      internalID: 1246019048621446742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3b23e0f9218184051b96429a017efa16
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_0: 87233344985705591
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_11: 7616856899843603816
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_12: -6422772192545505863
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_13: 6286572123169933950
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_14: 6725131403444678705
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_15: -6382436809160665510
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_16: -860381548072328221
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_17: 7638362091681446813
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_18: -8540077032696593585
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_19: 6895115253444407515
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_20: -6221099612851917054
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_21: -3751149322197323607
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_22: 560240274785523703
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_23: -7656818178689033464
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_24: -3910755388849012642
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_25: 4169534735441666636
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_26: 5929697380597370944
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_27: 5273828789261233844
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_28: 4397147809784365088
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_29: -5542016416907127291
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_30: 2689393404804587730
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_31: 5452483024185053690
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_32: 9165910176554141467
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_33: 807493651121621491
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_34: 1468110871614299987
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_35: 1482312848683526842
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_36: 2646264290186445270
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_37: 6914713265600681762
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_38: -636072788411633086
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_39: 6274817317479364016
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_4: 3399300355231682221
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_40: 5705726120230069382
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_41: -2388123278913803093
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_42: -1702941228051630677
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_43: -142941604282076821
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_44: 7425195908502897745
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_45: -3143527450475701132
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_46: -8748578193193120181
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_47: -3811121569926396347
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_48: 3739940047899443950
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_49: 6921314675635021091
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_5: 6940830737238666386
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_50: 1329675832999971051
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_51: 3941453421566099288
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_52: -5447655067798569435
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_53: 5612440838696085989
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_54: -2766461689212327280
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_55: 6733904093870563768
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_56: 9031037448933007628
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_57: -3956957423101459422
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_58: -1071068567951002431
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_59: 1316898456119134027
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_6: -2229561528240985056
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_60: 6125828679320685058
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_61: -9218498003612388396
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_62: -9083516974974939602
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_63: 885127063038176387
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_64: -1426349855964371555
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_65: -1336989844373311583
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_66: 5316165419694018574
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_67: -2575915816232699511
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_68: 8168497275435099345
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_69: -5660773819323927479
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_70: -2036100476495571130
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_71: 3995509318491970084
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_72: 2402234794481294480
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_73: 3618224485967582810
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_74: 914298674114135547
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_75: -8867924410881678101
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_76: -1822585056165102740
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_77: 5471245550041475892
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_78: -1438697883866845990
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_79: -8327659249651003878
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_8: 3531217924069224204
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_80: 1246019048621446742
+      SNES - Super Mario All-Stars_ Super Mario Bros. 3 - Miscellaneous - Power Ups-2_9: 3146539058781075124
+      fireflower: -1201374941033133958
+      mushroom: 3283488253621486918
+      one_up: 6757084060425703936
+      star: 9113508471850086449
+      tanooki_leaf: 6327652263847155654
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

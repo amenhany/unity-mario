@@ -86,7 +86,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 3.774487e-27
+        value: 1.3433442e-17
         inSlope: Infinity
         outSlope: Infinity
         tangentMode: 103
@@ -266,7 +266,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 3.774487e-27
+        value: 1.3433442e-17
         inSlope: Infinity
         outSlope: Infinity
         tangentMode: 103

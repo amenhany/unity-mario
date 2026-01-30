@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibrarySourceAsset
+  m_Library:
+  - m_Name: Idle
+    m_Hash: 1008081451
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: idle
+      m_Hash: 472167701
+      m_Sprite: {fileID: 1879007197071187102, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1879007197071187102, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: Walk
+    m_Hash: 765711723
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: walk_0
+      m_Hash: 759160682
+      m_Sprite: {fileID: 1879007197071187102, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1879007197071187102, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    - m_Name: walk_1
+      m_Hash: 439939068
+      m_Sprite: {fileID: -2626056158017496817, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2626056158017496817, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    - m_Name: walk_2
+      m_Hash: 53591622
+      m_Sprite: {fileID: -4411819115816806210, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4411819115816806210, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 3
+  - m_Name: Jump
+    m_Hash: 125937960
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: jump
+      m_Hash: 666043926
+      m_Sprite: {fileID: -325430228697201127, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -325430228697201127, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: Fall
+    m_Hash: 459436082
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: fall
+      m_Hash: 995155724
+      m_Sprite: {fileID: -4940331916535233392, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4940331916535233392, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: Sprint
+    m_Hash: 673992833
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: sprint_0
+      m_Hash: 715526476
+      m_Sprite: {fileID: -6822860597893772108, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6822860597893772108, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    - m_Name: sprint_1
+      m_Hash: 497099226
+      m_Sprite: {fileID: -6527904344179933784, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -6527904344179933784, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    - m_Name: sprint_2
+      m_Hash: 78147680
+      m_Sprite: {fileID: -3130069287443119680, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -3130069287443119680, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 3
+  - m_Name: SprintJump
+    m_Hash: 691558178
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: sprint_jump
+      m_Hash: 477210938
+      m_Sprite: {fileID: -7903983435190396487, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -7903983435190396487, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: Turn
+    m_Hash: 1227385
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: turn
+      m_Hash: 538973511
+      m_Sprite: {fileID: -4169651236531522660, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -4169651236531522660, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: Crouch
+    m_Hash: 131790382
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: crouch
+      m_Hash: 7795480
+      m_Sprite: {fileID: -2696207291260106526, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -2696207291260106526, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 1
+  - m_Name: PowerUp
+    m_Hash: 11392187
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: mario_small
+      m_Hash: 743624318
+      m_Sprite: {fileID: -3691868548748367864, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -3691868548748367864, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    - m_Name: mario_transition
+      m_Hash: 895081
+      m_Sprite: {fileID: -8682610839748859210, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: -8682610839748859210, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    - m_Name: mario_big
+      m_Hash: 668895707
+      m_Sprite: {fileID: 1879007197071187102, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+      m_FromMain: 0
+      m_SpriteOverride: {fileID: 1879007197071187102, guid: 8aefc402c878944f7a0f3696187d116b, type: 3}
+    m_FromMain: 0
+    m_EntryOverrideCount: 3
+  m_PrimaryLibraryGUID: 
+  m_ModificationHash: 639054138225790180
+  m_Version: 1

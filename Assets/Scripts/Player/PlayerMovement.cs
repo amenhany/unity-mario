@@ -22,7 +22,7 @@ public class PlayerMovement : MonoBehaviour
     #region Animator Variables
     private PlayerPowerStateMachine _state;
 
-    public bool IsWalking => Mathf.Abs(_moveInput) > 0.01f;
+    public float Input => _moveInput;
     public bool IsCrouching => _isCrouching && _state.CurrentState != PowerState.Small;
     #endregion
 
